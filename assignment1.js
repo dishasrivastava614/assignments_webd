@@ -11,7 +11,7 @@ async function createFile(content) {
 }
 
 createFile(`{
-    "name": "Ayush",
-    "age": 20,
+    "name": "Disha Srivastava",
+    "age": 19,
     "course": "B.Tech CSE"
 }`);
