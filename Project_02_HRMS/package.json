@@ -1,0 +1,25 @@
+{
+  "name": "cedar-hrms",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.cjs",
+    "demo": "npm run build && node server.cjs --demo",
+    "test": "node test.cjs",
+    "showcase": "node preview.cjs && npm run build -- --mode showcase"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0",
+    "bcryptjs": "^3.0.2",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^17.2.0",
+    "axios": "^1.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "bootstrap": "^5.3.7",
+    "vite": "^6.4.0"
+  }
+}
