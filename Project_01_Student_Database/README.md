@@ -1,6 +1,10 @@
 # CampusLedger | Student Database Management System
 Disha Srivastava · CSE 16 · 2500320100472
 
+**[Live Demo – CampusLedger](https://disha-campusledger.vercel.app)**
+
+Try the semester and attendance filters on the sample records. Changes stay in your browser.
+
 ## Classroom demo
 Run npm install, npm run build and npm start with Node 22.12+ and open http://127.0.0.1:4300. With no MONGODB_URI, changes are local to the browser. Vercel runs npm run showcase, a static React demo with fictional samples. Use fictional records only.
 
