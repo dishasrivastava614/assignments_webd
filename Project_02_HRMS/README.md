@@ -1,6 +1,10 @@
 # Cedar HRMS
 Disha Srivastava · CSE 16 · 2500320100472
 
+**[Live Demo – Cedar HRMS](https://disha-cedar-hrms.vercel.app)**
+
+Choose **Admin**, **Manager** or **Employee** to explore the demo. Changes stay in your browser.
+
 ## Quick demonstration on Windows
 Extract the ZIP first. Use Node.js 22.12 or newer. Run npm run demo and visit http://127.0.0.1:4200. Keep the terminal open. Ctrl+C stops the server. Use only fictional data.
 
